@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oven Bake - Homemade Cookies & Cakes</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#fff7f0,#ffe4d6,#fff0f5);
+    color:#333;
+    overflow-x:hidden;
+}
+
+/* Floating Background */
+body::before,
+body::after{
+    content:"";
+    position:fixed;
+    border-radius:50%;
+    filter:blur(90px);
+    z-index:-1;
+}
+
+body::before{
+    width:300px;
+    height:300px;
+    background:#ffb38a;
+    top:10%;
+    left:5%;
+}
+
+body::after{
+    width:350px;
+    height:350px;
+    background:#ff89b5;
+    bottom:10%;
+    right:5%;
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:4rem;
+    color:#c55a11;
+}
+
+header p{
+    margin-top:15px;
+    font-size:1.3rem;
+}
+
+/* Sections */
+section{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+/* Anti Gravity Cards */
+.card{
+    background:rgba(255,255,255,0.55);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:30px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.12);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-12px) rotate(-1deg);
+}
+
+/* Section Titles */
+.section-title{
+    text-align:center;
+    font-size:2.3rem;
+    margin-bottom:30px;
+    color:#a84300;
+}
+
+/* Bio */
+.bio p{
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+/* Menu Grid */
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.menu-item{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.menu-item:hover{
+    transform:translateY(-10px);
+}
+
+.menu-item h3{
+    color:#d35400;
+    margin-bottom:15px;
+}
+
+/* Healthy Alternatives */
+.alternative-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.alt-box{
+    background:white;
+    padding:20px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.alt-box h4{
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:40px;
+    color:#666;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:2.8rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🍪 Oven Bake</h1>
+    <p>Homemade Cookies, Cakes & Healthy Bakes</p>
+</header>
+
+<!-- BIO SECTION -->
+<section>
+    <div class="card bio">
+        <h2 class="section-title">About Anumeha</h2>
+
+        <p>
+            Hello! I am <strong>Anumeha Srivastava</strong>, a proud mother of two children
+            and a passionate home baker. I studied at
+            <strong>Jawahar Navodaya Vidyalaya, Prayagraj</strong> and hold a
+            <strong>Bachelor of Science (B.Sc.)</strong>,
+            <strong>Master of Science (M.Sc.)</strong>, and a
+            <strong>Diploma in Computer Science</strong>.
+        </p>
+
+        <br>
+
+        <p>
+            Baking has always been my creative outlet. Through Oven Bake,
+            I bring freshly baked cookies, cakes, cupcakes, donuts and brownies
+            made with love, quality ingredients and healthy alternatives whenever possible.
+        </p>
+    </div>
+</section>
+
+<!-- MENU SECTION -->
+<section>
+    <h2 class="section-title">Our Menu</h2>
+
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <h3>🍪 Cookies</h3>
+            <p>Chocolate Chip Cookies</p>
+            <p>Butter Cookies</p>
+            <p>Oatmeal Cookies</p>
+            <p>Almond Cookies</p>
+        </div>
+
+        <div class="menu-item">
+            <h3>🎂 Cakes</h3>
+            <p>Chocolate Cake</p>
+            <p>Vanilla Cake</p>
+            <p>Red Velvet Cake</p>
+            <p>Fruit Cake</p>
+        </div>
+
+        <div class="menu-item">
+            <h3>🧁 Cupcakes</h3>
+            <p>Chocolate Cupcakes</p>
+            <p>Vanilla Cupcakes</p>
+            <p>Rainbow Cupcakes</p>
+            <p>Fruit Cupcakes</p>
+        </div>
+
+        <div class="menu-item">
+            <h3>🍩 Donuts</h3>
+            <p>Classic Glazed</p>
+            <p>Chocolate Donuts</p>
+            <p>Strawberry Donuts</p>
+            <p>Cinnamon Sugar Donuts</p>
+        </div>
+
+        <div class="menu-item">
+            <h3>🍫 Brownies</h3>
+            <p>Fudge Brownies</p>
+            <p>Walnut Brownies</p>
+            <p>Dark Chocolate Brownies</p>
+            <p>Caramel Brownies</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- HEALTHY SECTION -->
+<section>
+    <div class="card">
+        <h2 class="section-title">Healthy Alternatives</h2>
+
+        <div class="alternative-grid">
+
+            <div class="alt-box">
+                <h4>Jaggery Instead of Sugar</h4>
+                <p>Natural sweetness with minerals and a rich flavor.</p>
+            </div>
+
+            <div class="alt-box">
+                <h4>Ragi Instead of Maida</h4>
+                <p>Higher fiber, calcium and better nutritional value.</p>
+            </div>
+
+            <div class="alt-box">
+                <h4>Whole Wheat Flour</h4>
+                <p>A healthier replacement for refined flour.</p>
+            </div>
+
+            <div class="alt-box">
+                <h4>Oats & Millet Blends</h4>
+                <p>Nutritious alternatives for cookies and cakes.</p>
+            </div>
+
+            <div class="alt-box">
+                <h4>Natural Sweeteners</h4>
+                <p>Dates, honey and jaggery-based recipes available.</p>
+            </div>
+
+            <div class="alt-box">
+                <h4>Dry Fruits & Seeds</h4>
+                <p>Added nutrition from almonds, walnuts, flax and chia seeds.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<footer>
+    <h3>Oven Bake</h3>
+    <p>Freshly Baked • Homemade • Made with Love ❤️</p>
+</footer>
+
+</body>
+</html>
+
+To make it more professional, I can also create:
+
+Product photos section
+WhatsApp order button
+Instagram link
+Online order form
+Price list
+Customer testimonials
+Animated floating cake/cookie graphics
+Fully responsive business landing page suitable for deployment on GitHub Pages or Netlify.
